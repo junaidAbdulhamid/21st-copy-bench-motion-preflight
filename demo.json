@@ -1,0 +1,53 @@
+{
+  "max_reduced_decorative_total_ms": 50,
+  "cases": [
+    {
+      "id": "open-postcard",
+      "expected_end_state": "postcard-open",
+      "essential_affordance": "close-postcard",
+      "normal": {
+        "end_state": "postcard-open",
+        "affordances": ["close-postcard"],
+        "effects": [{"id": "flip", "kind": "decorative", "duration_ms": 320}]
+      },
+      "reduced": {
+        "end_state": "postcard-open",
+        "affordances": ["close-postcard"],
+        "effects": [{"id": "focus-cue", "kind": "essential", "duration_ms": 0}]
+      }
+    },
+    {
+      "id": "show-caption",
+      "expected_end_state": "caption-open",
+      "essential_affordance": "hide-caption",
+      "normal": {
+        "end_state": "caption-open",
+        "affordances": ["hide-caption"],
+        "effects": [{"id": "slide", "kind": "decorative", "duration_ms": 200}]
+      },
+      "reduced": {
+        "end_state": "caption-hidden",
+        "affordances": [],
+        "effects": []
+      }
+    },
+    {
+      "id": "save-postcard",
+      "expected_end_state": "saved",
+      "essential_affordance": "undo-save",
+      "normal": {
+        "end_state": "saved",
+        "affordances": ["undo-save"],
+        "effects": [{"id": "confetti", "kind": "decorative", "duration_ms": 500}]
+      },
+      "reduced": {
+        "end_state": "saved",
+        "affordances": ["undo-save"],
+        "effects": [
+          {"id": "sparkle", "kind": "decorative", "duration_ms": 40},
+          {"id": "bounce", "kind": "decorative", "duration_ms": 40}
+        ]
+      }
+    }
+  ]
+}
